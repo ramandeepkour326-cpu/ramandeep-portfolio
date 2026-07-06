@@ -1,0 +1,25 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 50px;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+    font-size: 18px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+}
+
+img {
+    border-radius: 50%;
+    width: 200px;
+    border: 5px solid darkblue
+}
